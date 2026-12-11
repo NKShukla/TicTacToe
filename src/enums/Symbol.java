@@ -3,7 +3,15 @@ package enums;
 public enum Symbol {
     X("X"),
     O("O"),
-    EMPTY("");
+    EMPTY("-");
 
-    Symbol(String displayValue) {}
+    private final String displayValue;
+
+    Symbol(String displayValue) {
+        this.displayValue = displayValue;
+    }
+
+    public String getDisplayValue() {
+        return displayValue;
+    }
 }

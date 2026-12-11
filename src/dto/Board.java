@@ -137,4 +137,20 @@ public class Board {
 
         return true;
     }
+
+    public void printGrid() {
+
+        int m = grid.length;
+        int n = grid[0].length;
+
+        // all rows check
+        for(int i = 0; i < m; i++) {
+            System.out.print("[");
+            for(int j = 0; j < n; j++) {
+                System.out.print(" " + grid[i][j].getSymbol().getDisplayValue());
+            }
+            System.out.println("]");
+        }
+
+    }
 }
